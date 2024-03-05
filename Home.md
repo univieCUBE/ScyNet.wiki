@@ -10,6 +10,8 @@ This wiki serves as a collection of explanations, examples and tutorials.
 ### Features ###
  - [Model import](https://github.com/univieCUBE/ScyNet/wiki/Model-reduction#loading-a-model)
  - [Model reduction](https://github.com/univieCUBE/ScyNet/wiki/Model-reduction#creating-a-reduced-network)
+ - [Styling & Layout options]()
+ - [Contextualization with flux data]()
 
 ### Examples ###
 
