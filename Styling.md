@@ -1,4 +1,4 @@
-### Layout and Styling ###
+# Layout and Styling #
 ScyNet offers several options for changing the network layout, all of which can be found under `Apps -> ScyNet`. To run them, a network created by ScyNet needs to be selected first.
  - [Contextualize with Flux Data](https://github.com/univieCUBE/ScyNet/wiki/styling#contextualize-with-flux-data)
  - [Apply ScyNet Layout](https://github.com/univieCUBE/ScyNet/wiki/styling#Apply-ScyNet-Layout)
