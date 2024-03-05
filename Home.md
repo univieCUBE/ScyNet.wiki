@@ -16,5 +16,5 @@ This wiki serves as a collection of explanations, examples and tutorials.
 ### Examples ###
 
 ### Citing ScyNet ###
-
+At the present moment we are still working on the final stages of the manuscript. Once it is made public, a citation note will be included at this place.
 
