@@ -7,7 +7,11 @@ ScyNet offers several options for changing the network layout, all of which can 
  - [Toggle Zero Flux Edge Visibility](https://github.com/univieCUBE/ScyNet/wiki/styling#Toggle-Zero-Flux-Edge-Visibility)
 
 ## Contextualize with Flux Data ##
-
+ScyNet can contextualize the edges of the community network with flux data. This can be either single value fluxes (such as from FBA) or flux ranges (such as from FVA). To read the flux values with ScyNet, they need to be supplied as tab separated files (further requirements below).
+### FBA Flux File ###
+The flux vector of a single state can be visualized by providing the vector in a tab separated file. This file needs to contain two columns, called `reaction_id` and `flux`.
+### FVA Flux File ###
+Also flux ranges can be visualized with ScyNet. For doing so, a tab separated file with three columns needs to be provided: `reaction_id`, `min_flux`, `max_flux`.
 
 ## Apply ScyNet Layout ##
 Places all nodes into concentric circles based on node type and connection to community member nodes. This layout is automatically applied when creating a simplified community network.
