@@ -11,7 +11,7 @@ ScyNet can contextualize the edges of the community network with flux data. This
 ### FBA Flux File ###
 The flux vector of a single state can be visualized by providing the vector in a tab separated file. This file needs to contain two columns, called `reaction_id` and `flux`.
 
-[Example file](https://github.com/univieCUBE/ScyNet/blob/main/data/toy/koch_com_model_fba.csv)
+[Example file:](https://github.com/univieCUBE/ScyNet/blob/main/data/toy/koch_com_model_fba.csv)
 |reaction_id|flux|
 |---|---|
 |dv_TP_H2_TP_dv_External_Species|2.983079|
@@ -22,7 +22,7 @@ The flux vector of a single state can be visualized by providing the vector in a
 ### FVA Flux File ###
 Also flux ranges can be visualized with ScyNet. For doing so, a tab separated file with three columns needs to be provided: `reaction_id`, `min_flux`, `max_flux`.
 
-[Example file](https://github.com/univieCUBE/ScyNet/blob/main/data/toy/koch_com_model_fva.csv)
+[Example file:](https://github.com/univieCUBE/ScyNet/blob/main/data/toy/koch_com_model_fva.csv)
 |reaction_id|min_flux|max_flux|
 |---|---|---|
 |dv_TP_H2_TP_dv_External_Species	|-353.182659	|39.428060|
