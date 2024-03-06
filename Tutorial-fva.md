@@ -16,4 +16,15 @@ The resulting network is already greatly reduced, having only 36 nodes and 90 re
 ## Contextualization with FVA results ##
 Next, we investigate what cross-feeding interactions are possible within this community. To this end, flux variability analysis (FVA) was used on the SBML model with PyCoMo. The results are stored in a three column tab-separated file called [koch_com_model_fva_9sp.csv](https://github.com/univieCUBE/ScyNet/blob/main/data/toy/koch_com_model_fva_9sp.csv).
 
-Download the file, then run the contextualization with `Apps -> ScyNet -> Contextualize with Flux Data`, selecting `koch_com_model_fva_9sp.csv`.
+Download the file, then run the contextualization with `Apps -> ScyNet -> Contextualize with Flux Data`, selecting `koch_com_model_fva_9sp.csv`. The resulting network will show edges that can carry flux. Edges are styled relative to the community members, either consuming metabolites (green), secreting metabolites (orange), or both (purple).
+
+![scynet_koch_context](https://github.com/univieCUBE/ScyNet/assets/83495351/ba6b381d-68ab-4b1b-b5f1-8798358a4771)
+
+## Cross-feeding interactions ##
+
+The network now shows a variety of metabolites and reactions. However, if we are interested in cross-feeding interactions, it would still be difficult to see which metabolites are part of such interactions. ScyNet allows to further reduce the network to only community members and cross-fed metabolites. To do so, select `Apps -> ScyNet -> Toggle Non-Cross-Fed Metabolite Visibility` in the menu.
+
+Next, we can arrange the remaining nodes and edges in the more evenly by running the ScyNet layout algorithm. It can be run via `Apps -> ScyNet -> Apply ScyNet Layout`.
+
+![scynet_koch_cf](https://github.com/univieCUBE/ScyNet/assets/83495351/71ee0382-df75-4c5a-ba6d-b94b483e34e9)
+
