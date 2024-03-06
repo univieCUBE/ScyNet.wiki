@@ -14,4 +14,6 @@ The resulting network is already greatly reduced, having only 36 nodes and 90 re
 ![scynet_koch_simpl](https://github.com/univieCUBE/ScyNet/assets/83495351/69c850e1-9d83-43a6-96e3-eea0c9560467)
 
 ## Contextualization with FVA results ##
+Next, we investigate what cross-feeding interactions are possible within this community. To this end, flux variability analysis (FVA) was used on the SBML model with PyCoMo. The results are stored in a three column tab-separated file called [koch_com_model_fva_9sp.csv](https://github.com/univieCUBE/ScyNet/blob/main/data/toy/koch_com_model_fva_9sp.csv).
 
+Download the file, then run the contextualization with `Apps -> ScyNet -> Contextualize with Flux Data`, selecting `koch_com_model_fva_9sp.csv`.
