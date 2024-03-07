@@ -1,0 +1,28 @@
+This tutorial will go through the visualization of a community of 3 gut microbes. 
+## Model preparation ##
+The metabolic models for the individual organisms are part of the [AGORA collection](https://doi.org/10.1038/nbt.3703). The community metabolic model was generated with [PyCoMo](https://github.com/univieCUBE/PyCoMo), resulting in the SBML file [agora_gut_com_model_3sp.xml](https://github.com/univieCUBE/ScyNet/blob/main/data/toy/agora_gut_com_model_3sp.xml) found in the toy data folder.
+
+Download the community metabolic model file [agora_gut_com_model_3sp.xml](https://github.com/univieCUBE/ScyNet/blob/main/data/toy/agora_gut_com_model_3sp.xml). Next import the model via the menu points `File -> Import -> Network from file`, and select the SBML file. Depending on your hardware, this process can take a minute or two. After the import is finished, there should be a new network collection called `agora_gut_com_model_3sp`, containing three networks with prefix `All:`, `Base:`, and `Kinetic:`.
+
+![scynet_agora_import](https://github.com/univieCUBE/ScyNet/assets/83495351/850011c4-e6d2-4f8e-8e42-beb8d36e99e5)
+
+## Model Simplification ##
+The next step is reducing the model to community members and exchange metabolites. To do so, select either the `All:` or `Kinetic:` network in the `agora_gut_com_model_3sp` network collection and run the network simplification via `Apps -> ScyNet -> Create Simplified Community Network`. This will produce a new network collection and network, both named `ScyNet: agora_gut_com_model_3sp`.
+
+While the reduced network still has many nodes and connections, it is already less than 10% of the original models' size.
+
+![scynet_agora_simpl](https://github.com/univieCUBE/ScyNet/assets/83495351/88290d21-b652-43fa-a5b8-531cddb8ede8)
+
+## Contextualization with FVA results ##
+Next, we investigate what cross-feeding interactions are realised within this community when maximizing growth-rate. To this end, flux balance analysis (FBA) was used on the SBML model with PyCoMo (at equal abundance of the three community members). The results are stored in a two column tab-separated file called [agora_gut_com_model_3sp_fba.csv](https://github.com/univieCUBE/ScyNet/blob/main/data/toy/agora_gut_com_model_3sp_fba.csv).
+
+Download the file, then run the contextualization with `Apps -> ScyNet -> Contextualize with Flux Data`, selecting `agora_gut_com_model_3sp_fba.csv`. The resulting network will show edges that can carry flux. Edges are styled relative to the community members, either consuming metabolites (green), or secreting metabolites (orange).
+
+![screenshot_3](https://github.com/univieCUBE/ScyNet/assets/83495351/7ca8429e-8ab2-404a-9c97-bb1b5b0949da)
+
+## Cross-feeding interactions ##
+
+The network now shows a variety of metabolites and reactions. However, if we are interested in cross-feeding interactions, it would still be difficult to see which metabolites are part of such interactions. ScyNet allows to further reduce the network to only community members and cross-fed metabolites. To do so, select `Apps -> ScyNet -> Toggle Non-Cross-Fed Metabolite Visibility` in the menu.
+
+Next, we can arrange the remaining nodes and edges in the more evenly by running the ScyNet layout algorithm. It can be run via `Apps -> ScyNet -> Apply ScyNet Layout`.
+
