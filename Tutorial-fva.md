@@ -24,7 +24,7 @@ Download the file, then run the contextualization with `Apps -> ScyNet -> Contex
 
 The network now shows a variety of metabolites and reactions. However, if we are interested in cross-feeding interactions, it would still be difficult to see which metabolites are part of such interactions. ScyNet allows to further reduce the network to only community members and cross-fed metabolites. To do so, select `Apps -> ScyNet -> Toggle Non-Cross-Fed Metabolite Visibility` in the menu.
 
-Next, we can arrange the remaining nodes and edges in the more evenly by running the ScyNet layout algorithm. It can be run via `Apps -> ScyNet -> Apply ScyNet Layout`.
+Next, we can arrange the remaining nodes and edges more evenly by running the ScyNet layout algorithm. It can be run via `Apps -> ScyNet -> Apply ScyNet Layout`.
 
 ![scynet_koch_cf](https://github.com/univieCUBE/ScyNet/assets/83495351/71ee0382-df75-4c5a-ba6d-b94b483e34e9)
 
