@@ -18,8 +18,6 @@ Next, we investigate what cross-feeding interactions are realised within this co
 
 Download the file, then run the contextualization with `Apps -> ScyNet -> Contextualize with Flux Data`, selecting `agora_gut_com_model_3sp_fba.csv`. The resulting network will show edges that can carry flux. Edges are styled relative to the community members, either consuming metabolites (green), or secreting metabolites (orange).
 
-![screenshot_3](https://github.com/univieCUBE/ScyNet/assets/83495351/7ca8429e-8ab2-404a-9c97-bb1b5b0949da)
-
 ## Cross-feeding interactions ##
 
 The network now shows a variety of metabolites and reactions. However, if we are interested in cross-feeding interactions, it would still be difficult to see which metabolites are part of such interactions. ScyNet allows to further reduce the network to only community members and cross-fed metabolites. To do so, select `Apps -> ScyNet -> Toggle Non-Cross-Fed Metabolite Visibility` in the menu.
