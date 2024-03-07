@@ -22,6 +22,7 @@ Download the file, then run the contextualization with `Apps -> ScyNet -> Contex
 
 ## Visualize flux values ##
 
+## Show inactive reactions ##
 
 ## Cross-feeding interactions ##
 
