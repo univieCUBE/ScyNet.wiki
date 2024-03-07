@@ -13,10 +13,15 @@ While the reduced network still has many nodes and connections, it is already le
 
 ![scynet_agora_simpl](https://github.com/univieCUBE/ScyNet/assets/83495351/88290d21-b652-43fa-a5b8-531cddb8ede8)
 
-## Contextualization with FVA results ##
+## Contextualization with FBA results ##
 Next, we investigate what cross-feeding interactions are realised within this community when maximizing growth-rate. To this end, flux balance analysis (FBA) was used on the SBML model with PyCoMo (at equal abundance of the three community members). The results are stored in a two column tab-separated file called [agora_gut_com_model_3sp_fba.csv](https://github.com/univieCUBE/ScyNet/blob/main/data/toy/agora_gut_com_model_3sp_fba.csv).
 
 Download the file, then run the contextualization with `Apps -> ScyNet -> Contextualize with Flux Data`, selecting `agora_gut_com_model_3sp_fba.csv`. The resulting network will show edges that can carry flux. Edges are styled relative to the community members, either consuming metabolites (green), or secreting metabolites (orange).
+
+![scynet_agora_context](https://github.com/univieCUBE/ScyNet/assets/83495351/f789baa6-8b19-48dd-be09-8832933c1ade)
+
+## Visualize flux values ##
+
 
 ## Cross-feeding interactions ##
 
